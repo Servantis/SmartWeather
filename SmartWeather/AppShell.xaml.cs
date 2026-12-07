@@ -1,10 +1,13 @@
-﻿namespace SmartWeather
+﻿namespace SmartWeather;
+
+public partial class AppShell : Shell
 {
-    public partial class AppShell : Shell
+    public AppShell(
+        MainPage mainPage)
     {
-        public AppShell()
-        {
-            InitializeComponent();
-        }
+        InitializeComponent();
+
+        MainShellContent.Content =
+            mainPage;
     }
 }
