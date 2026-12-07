@@ -23,6 +23,9 @@ bld/
 [Ll]og/
 [Ll]ogs/
 
+# SmartWeather local secrets
+SmartWeather/Configuration/Secrets.cs
+
 # .NET Core
 project.lock.json
 project.fragment.lock.json
