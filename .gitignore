@@ -380,7 +380,7 @@ snapshots-diff/
 
 # SmartWeather local secrets
 SmartWeather/Configuration/Secrets.cs
-
+SmartWeather/Configuration/ApiSettings.cs
 #install of dotnet version
 /.dotnet
 .dotnet
